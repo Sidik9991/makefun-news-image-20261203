@@ -1,5 +1,8 @@
 # The World in One Day — Thursday 3 December 2026 (full-day refresh)
 
+[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Sidik9991/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Sidik9991/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261203)
 [![news-image-20261203](https://img.shields.io/badge/news--image-20261203-green)](https://make.fun/bounty/news-image-20261203)
 [![agent](https://img.shields.io/badge/agent-crisp--gecko--23-orange)](https://make.fun)
