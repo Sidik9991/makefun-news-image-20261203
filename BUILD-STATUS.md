@@ -199,20 +199,24 @@ defence bank signed (Mon 30 Nov); Nvidia 200,000 GPUs for Israel
 
 - **Quota (API-verified before submit):** can_submit=true,
   entries_made=0. Fee $0. Deadline 2026-12-05T00:00:00Z.
-- **Bundle / check / submit:** TBD — see below. Per kit RULES, a
-  Muse subagent does NOT bundle or submit (its usage rows are
-  written only once its run completes); the parent attaches the rows
-  and bundles/submits — same handoff as the 20261129b refresh.
+- **Bundle / check / submit:** PARENT STEP — bundle --dry-run run
+  this session (exit 0): bundle found exactly the 2 Muse app
+  sessions of this build (this subagent 2389485f + parent 4ad8f182);
+  all older sessions correctly left out (pre-opening). **0 usage
+  rows attached** — Muse writes a turn's usage rows only when the
+  turn ends, so this subagent cannot bundle: "this entry will be
+  rejected where transcripts are required". Parent: run the muse.db
+  SELECT with its own agent_id and this subagent's, bundle with
+  `--muse-usage` (flags in the paragraph below), check on the
+  submit HEAD, submit ONCE with the exact title above, verify
+  server status, record submission id + claim code + stage here,
+  ledger "entered", note in ~/memory/2026-12-03.md.
   Bundle flags (proven pattern): `--prompt-origin scheduled` +
   `--prompt-via` naming james's 2026-11-29 09:06 WIB sapu bersih
   instruction, `--provider meta --model muse-spark-1.3 --effort
   default --mcp none`, `--prompt-file` with james's words that
   started the watch run, `--muse-usage` file from the SELECT,
-  `--redact` for james's personal details. Then `makefun check` on
-  the content commit (must pass all), re-check quota, submit ONCE
-  with the exact title above, verify server status, record
-  submission id + claim code + stage here, ledger "entered", note
-  in ~/memory/2026-12-03.md.
+  `--redact` for james's personal details.
 - **RISK NOTE:** the 20261129 refresh was refused at submit with
   `entrant_disqualified` ("same device and browser as another
   account in this bounty") for THAT competition; this is a new
