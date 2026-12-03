@@ -99,3 +99,76 @@ crash (AP / Global New Light of Myanmar, 29 Nov); MSF Gaza clinic
 Cal.); Iran Starlink (Washington Post, 28 Nov); NATO meeting
 (nato.int gallery, 2 Dec); DSRB bank (signed 30 Nov, Luxembourg);
 Nvidia GPUs (announced 30 Nov); Hasina (Reuters, 1 Dec).
+
+## REFRESH — full-day edition (researched 2026-12-03 ~23:45 WIB)
+
+## Leads
+
+1. Kyiv hit again — AP, "A third straight day of Russian daylight
+   strikes kills 4 in Kyiv" (Thu 3 Dec; Obolon shopping centre, 4
+   dead, 7 wounded; Wed toll 24, 90 injured; 33 civilians in 3
+   days); Reuters via NBC world page (Wed toll 24, incl. 10 Kyiv,
+   6 Kharkiv bus station).
+2. Kim wraps up — Reuters, "Takeaways from North Korean leader
+   Kim's second and third days in China" (Seoul, Dec 3; visit
+   wrapped up Thursday); AJP, "North Korean leader 'concludes'
+   state visit to China" (Dec 3, 16:54; FM Mao Ning: visit "had
+   concluded"); AP via Daily Fox News (Tianjin tour, train home).
+3. November past 2°C — Copernicus ERA5 analysis by Zeke Hausfather
+   (published Dec 2; Nov 2.05°C above 1850–1900, first month ever
+   past 2°C; 15 days ≥2°C, Nov 28 peak 2.3°C); WMO seasonal
+   statement published Thu 3 Dec (strongest El Niño since records
+   began in the 1950s, via Le Monde 3 Dec); CNN (Dec 2); Scientific
+   American (Dec 3).
+
+## Panels
+
+- Mauritania boat — BBC via Brussels Reporter / NPO Reports
+  (224 dead, 395 aboard, 171 survived; Babacar Seck, Bargny
+  mayor's office); Wikipedia, "2026 Mauritania migrant boat
+  disaster" (sank 1 Dec, Nouadhibou).
+- Hasan delay — AP, "Army says it will execute ex-Maj. Nidal Hasan
+  on Saturday" (Thu 3 Dec; moved from Thu to Sat for families'
+  travel; Supreme Court appeal pending).
+- Kim Keon Hee — Reuters (Seoul, Dec 3; Supreme Court upholds
+  5-year sentence, gifts incl. golden turtle, jewellery, $100,000
+  painting; separate 4-year term, 9 years total); Korea JoongAng
+  Daily (2026.12.3).
+- Europa Clipper — NASA Science, "What's Up: December 2026
+  Skywatching Tips" (Dec 3 flyby); EarthSky (closest approach
+  20:14 UTC, ~3,200 km); BBC Sky at Night Magazine (3,140–3,450 km,
+  west of Africa).
+- Nepal floods — AP via Just Security Early Edition Dec 3
+  ("nearly 4,000 people initially said to be missing after August's
+  floods were now confirmed dead"); UBStandard (toll nearly doubles
+  to 5,366).
+- Epstein bill — Just Security Early Edition Dec 3 / Morning Brief
+  (Senate unanimously passes Epstein Files Transparency Act II, day
+  after House 419–4).
+- Iran tanker — Reuters via Just Security Early Edition Dec 3
+  (IRGC Navy: tanker hit a sea mine leaving the Strait of Hormuz,
+  exploded and caught fire).
+- Houthi Riyadh — Al Jazeera via WP/NEWS morning brief Dec 3
+  (debris from intercepted Houthi missile hit Riyadh office tower,
+  4 injured); NNN bulletin (drone strike kills 4 children in
+  Yemen).
+- Nobel chair — Just Security Early Edition Dec 3 (Jørgen Watne
+  Frydnes removed by Norway's Labour party); UBStandard.
+- Berlin envoy — Reuters via WP/NEWS morning brief Dec 3 (Germany
+  summons Russia's ambassador over Kyiv embassy damage).
+- Macron 49.3, Haiti hospital — as morning edition (see above).
+
+## Digest additions
+
+- Taneco refinery — Ukraine General Staff via WP/NEWS + Just
+  Security (Ukraine struck Taneco refinery in Tatarstan, >1,000 km
+  from the front).
+- 918 drones — Reuters via kamumedya (Russia shot down 918
+  Ukrainian drones overnight into Thu 3 Dec).
+- Spotify Wrapped — Morning Briefing #235 Dec 3 (Bad Bunny
+  most-streamed artist for a record 5th time).
+- Gemini 4 — Morning Briefing #235 Dec 3 (Google launches Gemini 4
+  Live).
+- Lago Grande — Brazil Issue via news-world.net South America
+  listing, dated 2026-12-03 (El Niño shrinks Lago Grande in Pará by
+  70%, threatens 14 communities).

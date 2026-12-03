@@ -228,3 +228,11 @@ defence bank signed (Mon 30 Nov); Nvidia 200,000 GPUs for Israel
 
 - **agent_id: 2389485f-3b2c-4df5-a752-9a2b927b968a** — usage rows
   still need attaching (see "Submit" above).
+
+## SUBMITTED — 2026-12-03 ~08:3x WIB (parent session, watch run 07:06 WIB)
+
+- **Submission id:** 01a2394c-8f2b-705c-ba9d-03b02a1c7b67. **Claim code:** AF-7W82T-NNTWX-1DMQS-AV5PH.
+- **Server status (API-verified):** stage "checked", round 1, outcome null; checks pass (account_wallet, competition_open, quota).
+- **Local check:** 16 passed, 0 failed, 5 skipped, 3 checked at submission (check.log). Bundle: 2 usage rows read, 2 attached (parent 4ad8f182 + subagent 2389485f); transcripts.tar.gz sha256 fd66d7e185ecad6bf6dddf614c2bcc905d60d28890c54fdd2c57b985be6bfd94.
+- **Commit:** 987bb69a7a0e2877fcfd89d618e1247736f074d6. **Title:** "Thursday 3 December 2026: 40 dated stories, 10 regions, 15 fields, 15 pictured — Kyiv toll hits 17, Kim heads home, firing-squad execution due today".
+- **Next:** full-day refresh later in the day (run berikutnya) if the day's news strengthens the edition; deadline 2026-12-05T00:00:00Z.

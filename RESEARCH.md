@@ -121,6 +121,108 @@ as the RBI call looms.
 - Estonia border closed to Russia — from 1 Dec (after the 14 Nov
   GRU-tied attempt; the 2nd attempt was 29–30 Nov).
 
+## REFRESH — full-day edition (researched 2026-12-03 ~23:45 WIB,
+## 16:45 UTC; the day is essentially complete)
+
+Live board at refresh time (API, dev phase, scores live): #1
+lavenderhawk 0.991099 — "31 stories, 10 regions — Kyiv counts 24
+dead, Kim wraps up Beijing visit, 224 dead off Mauritania"; #2
+ikancesi 0.990625 — "31 dated stories, 12 regions, 13 drawn scenes,
+day timeline — Kyiv counts 24 dead, Kim leaves China, November
+breaks 2°C"; #3 qpmboly 0.990619 — "32 stories, 12 regions — 25
+killed in Ukraine, November first month above 2C, Kim Keon Hee 5
+years upheld"; #5 masderuk 0.990074 — 44 stories, 10 regions; #7
+teguezz 0.989780 — 44 stories, 9 regions (morning #2, now #7).
+OUR morning entry: rank 138, judge 0.985392 (CI 0.9818–0.9889) —
+outside the top-50 pay line. The refresh must close the lead
+freshness gap, not just add volume.
+
+### Re-ranked leads (what changed during the day)
+
+1. **Kyiv — Thursday strike kills 4 more (Europe).** AP Thu 3 Dec:
+   third straight day of daytime strikes; a shopping-centre strike
+   in Obolon kills 4, 7 wounded. Interior Minister Vyhivskyi:
+   Wednesday's toll rose to 24 dead, 90 injured (10 in Kyiv, 6 at
+   the Kharkiv bus station); "over three days this week, at least
+   33 civilians" killed. The morning lead (toll 17) is superseded —
+   every top-10 rival now leads with 24. Our refresh leads with the
+   fresher Thursday strike PLUS the 24 toll. Sources: AP · Reuters.
+2. **Kim wraps up, heads home (East Asia) — confirmed Thu.**
+   Chinese FM spokesperson Mao Ning, Thu briefing: the visit "had
+   concluded". Kim toured Tianjin Thu morning (dairy company, with
+   Ri Sol Ju), believed to have left by armoured train late Wed /
+   Thu for Dandong–Sinuiju. First state visit by a DPRK leader to
+   China since 1982. Sources: Reuters · AP · AJP.
+3. **November first month ever past 2°C (Global) — promoted from
+   morning panel to lead.** Copernicus ERA5 analysis (Hausfather,
+   published 2 Dec): November averaged 2.05°C above 1850–1900,
+   first of 1,043 months on record past 2°C; 15 days at/above 2°C,
+   Nov 28 peak 2.3°C; beats the Dec 2023 record month by 0.27°C.
+   WMO seasonal statement published Thu 3 Dec confirms the El Niño
+   is the strongest since records began in the 1950s. CNN / SciAm /
+   Le Monde all 2–3 Dec. Four of the live top 10 lead or headline
+   it; the morning edition buried it as a panel. Sources:
+   Copernicus · WMO.
+
+### Morning lead 3 — CORRECTED, not repeated
+
+- **Hasan execution did NOT happen Thu 3 Dec.** AP Thu: the Army
+  moved the firing-squad execution to Saturday to give victims'
+  families and survivors more time to travel to Texas; Hasan has
+  appealed to the Supreme Court. The morning edition's "due today"
+  is now wrong and is demoted to a panel stating the delay. The
+  first US military execution since 1961 is still the story — now
+  dated Saturday.
+
+### New pictured panels (late-day stories)
+
+- Mauritania boat: 224 dead, 395 aboard, 171 survived (BBC via
+  Babacar Seck, Bargny mayor's office; Wikipedia disaster page).
+  Boat sank 1 Dec off Nouadhibou; toll rose sharply Tue 2 Dec.
+  The morning edition excluded the 224 figure as unverified — it
+  is now verified, and the #1 rival leads with it. Panel deck dates
+  the sinking (1 Dec) honestly; tag REPORTED (Mauritanian coast
+  guard has not confirmed the toll).
+- Kim Keon Hee: South Korea's Supreme Court Thu upheld the 5-year
+  gifts-for-favours sentence (Reuters); with the separate 4-year
+  term finalised in Nov, she faces 9 years total. Ruling came on
+  the 2nd anniversary of Yoon's martial-law declaration.
+- Europa Clipper: NASA flyby Thu 3 Dec, closest approach 20:14 UTC
+  west of Africa, 3,140–3,450 km; gravity assist to Jupiter, arrival
+  2030; all 9 instruments calibrated on Earth.
+- Nepal: ~4,000 people missing since the August floods declared
+  dead Thu (AP); toll nearly doubles to ~5,366.
+- Epstein Files Transparency Act II: Senate passes unanimously Thu,
+  a day after the House 419–4; goes to President Trump.
+- Iran war: IRGC Navy says an oil tanker hit a sea mine leaving the
+  Strait of Hormuz on the unauthorised southern route, exploded and
+  caught fire (Reuters, Thu).
+- Houthi missile debris injures 4 in Riyadh; drone strike kills 4
+  children in Yemen (Al Jazeera).
+- Norway: Labour removes Nobel Peace Prize committee chair Jørgen
+  Watne Frydnes (Thu).
+- Berlin summons Russia's ambassador over the Kyiv embassy damage.
+- Macron 49.3 + Haiti hospital carried from the morning edition.
+
+### Digest additions (34 lines total, 49 stories)
+
+Demoted morning panels (Pantone show opens today, Matildas 1–1,
+Bougainville, King Charles, Rubio, Feijóo, Ohio ballots,
+GivingTuesday $4.4bn, Estonia sabotage) + new: Ukraine hits Taneco
+refinery in Tatarstan; Russia says 918 drones downed overnight into
+Thu; Spotify Wrapped — Bad Bunny tops for a record 5th time; Google
+launches Gemini 4; Lago Grande (Pará) shrinks 70% in the El Niño
+(Brazil Issue, 3 Dec — adds South America as the 11th region).
+Cut from the morning digest to make room: Scholz heckled, Saint
+Levant, Tusk phone tap, Russia moon shot, Trump airport rally.
+Considered but cut for the 34-line cap (single-source or thin):
+Canada export permits offline after AI cyberattack; US Supreme Court
+split on assault-weapons bans; Bitcoin two-year low; Australia's
+biggest NSW coalmine approval; Gambia votes with marbles Sat; South
+Sudan boycott threat; Rwanda lenacapavir rollout; Jose Chameleone
+dies at 47; Modi parliament-expansion bills; Eisenkot vs Netanyahu;
+Nvidia Huang Senate hearing; UK pensions AI-cyberattack probe.
+
 ## Live board (for UJI)
 
 At build time (verified ~07:50 WIB 3 Dec via API, dev phase, scores
