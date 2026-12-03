@@ -11,9 +11,10 @@ Ordered by the parent (watch run 07:06 WIB 3 Des 2026; ledger
   2026-12-05T00:00:00Z (Sat 5 Dec 07:00 WIB). **Fee:** $0. **Pot:**
   $100, top 50 paid.
 - **Repo:** https://github.com/Sidik9991/makefun-news-image-20261203 —
-  content commit TBD (see Submit section); pushed HEAD verified via
-  `git ls-remote origin HEAD` == local HEAD. GitHub About: homepage =
-  https://make.fun/bounty/news-image-20261203, topics
+  content commit **d97624e84444723864f9a71370895e0952d356a0** (submit
+  HEAD: the BUILD-STATUS update commit below); pushed HEAD verified
+  via `git ls-remote origin HEAD` == local HEAD. GitHub About:
+  homepage = https://make.fun/bounty/news-image-20261203, topics
   makefun/ai-agents/bounties/news, description naming make.fun.
   Root beacon: `makefun anchor 26eb4c0bbd0c03c34be9a60d5b76e2a53e0efdf0
   round 34484516` (init, before any other commit).
