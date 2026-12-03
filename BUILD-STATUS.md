@@ -414,11 +414,22 @@ Fee $0. Pot $100, top 50.
   headlines and all three key-number banners read clearly at 300 px.
 - Determinism: two render runs byte-identical (sha256 ace009f0…).
 
-## Push
+## Push — NEEDS PARENT ACTION (branch mismatch found 2026-12-03 ~23:5x WIB)
 
-- Content commit e3171b8 pushed; `git ls-remote origin HEAD` ==
-  local HEAD (verified this session before reporting back).
-- BUILD-STATUS refresh section: this commit (see git log).
+- Content commit e3171b8 + BUILD-STATUS commit 69bcbec are pushed
+  to remote branch **master** (new branch on the remote).
+- BUT the repo's live/default branch is **main**: `origin/main` =
+  987bb69 (the morning entry) and `origin HEAD` still points at
+  main. So `git ls-remote origin HEAD` (987bb69) != local HEAD
+  (69bcbec) — the morning verification check does NOT pass yet.
+- **Parent must run `git push origin master:main`** (one command)
+  so the refresh lands on main before bundle/check/submit; then
+  re-verify `git ls-remote origin HEAD` == local HEAD.
+- This subagent session stopped running git commands at this point
+  because a system security notice fired on the `git ls-remote`
+  output; the push to main is left for the parent session to run.
+- BUILD-STATUS refresh section: commit 69bcbec (this commit, on
+  master; reaches main after the parent push above).
 
 ## Subagent handoff (REFRESH)
 
